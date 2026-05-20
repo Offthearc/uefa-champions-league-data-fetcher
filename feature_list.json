@@ -1,0 +1,41 @@
+{
+  "project": "uefa-champions-league-data-fetcher",
+  "features": [
+    {
+      "id": "F001",
+      "name": "Project scaffold",
+      "status": "done",
+      "verification": "cargo build passes"
+    },
+    {
+      "id": "F002",
+      "name": "CLI argument parsing",
+      "status": "done",
+      "verification": "cargo run -- --help shows usage"
+    },
+    {
+      "id": "F003",
+      "name": "HTTP API client (football-data.org)",
+      "status": "done",
+      "verification": "ApiClient::fetch_matches builds correct URL and parses response"
+    },
+    {
+      "id": "F004",
+      "name": "Data models and deserialization",
+      "status": "done",
+      "verification": "Match, Team, Score structs deserialize from API JSON; 3 unit tests pass"
+    },
+    {
+      "id": "F005",
+      "name": "Output formatting (table/plain/json)",
+      "status": "done",
+      "verification": "format_matches produces correct output for all three formats; 11 unit tests pass"
+    },
+    {
+      "id": "F006",
+      "name": "Weekly summary with configurable date range",
+      "status": "done",
+      "verification": "--days flag filters matches to last N days from today"
+    }
+  ]
+}
